@@ -1,0 +1,2945 @@
+{
+ "format": "pilote-gamme",
+ "version": 1,
+ "maj": "01/12/2026",
+ "source": "Gamme PILOTE du 01/12/2026 : retrait de Cœur d'Avenir (absorbée par Cœur de Régions) ; PV des contrats Corum relus sur la grille INOVEA transmise le 01/12/2026 ; SCPI bulletins T3 2026 ; fiches de financement 09 à 11/2026",
+ "scpi": {
+  "maj": "01/12/2026",
+  "source": "Référentiel PILOTE : données SCPI vérifiées le 15/11/2026 sur les bulletins officiels du 3e trimestre 2026 (2e trimestre pour les NCap) + frais et rémunérations de la grille INOVEA du 17/04/2026 ; liens officiels des SCPI fournis par Alexandre (17/11/2026) ; retrait de Sogenial Cœur d'Avenir, absorbée par Cœur de Régions (01/12/2026)",
+  "data": [
+   {
+    "nom": "Alderan Activimmo",
+    "prix": 613.5,
+    "rdt": {
+     "2022": 5.5,
+     "2023": 5.52,
+     "2024": 5.5,
+     "2025": 5.49
+    },
+    "fraisGestion": 12,
+    "fraisSous": 12.72,
+    "remInovea": 8,
+    "pv": 0.51,
+    "immeubles": 182,
+    "locataires": 366,
+    "secteurs": {
+     "Logistique / activités": 92.8,
+     "Autres": 7.2
+    },
+    "site": "https://alderan.fr/scpi-documentation/",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "France": 73.3,
+     "Espagne": 14.6,
+     "Italie": 3.8,
+     "Allemagne": 3.2,
+     "Pays-Bas": 2.7,
+     "Irlande": 1.5,
+     "Portugal": 0.9
+    },
+    "maj": "30/09/2026 · prix porté de 610 € à 613,50 € au 01/07/2026",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Alderan Comète",
+    "prix": 250,
+    "rdt": {
+     "2024": 10.62,
+     "2025": 9
+    },
+    "fraisGestion": 13.2,
+    "fraisSous": 12,
+    "remInovea": 8,
+    "pv": 0.51,
+    "immeubles": 44,
+    "locataires": 130,
+    "secteurs": {
+     "Mixte (commerces / bureaux)": 23.5,
+     "Logistique / activités": 23.2,
+     "Commerces": 22.1,
+     "Hôtellerie": 12.5,
+     "Bureaux": 8.9,
+     "Loisirs / services": 5.8,
+     "Life science": 2.9,
+     "Éducation": 1.1
+    },
+    "site": "https://alderan.fr/scpi-comete-documentation/",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Royaume-Uni": 51.3,
+     "Canada": 12.0,
+     "Espagne": 11.3,
+     "Italie": 9.7,
+     "Pays-Bas": 8.5,
+     "Pologne": 4.1,
+     "Irlande": 3.1
+    },
+    "maj": "30/09/2026 · immeubles = 40 au 30/06 + 4 acquisitions du trimestre",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Arkéa Momentime",
+    "prix": 200,
+    "rdt": {
+     "2025": 9.25
+    },
+    "fraisGestion": 12,
+    "fraisSous": 12,
+    "remInovea": 7,
+    "pv": 0.51,
+    "immeubles": 4,
+    "locataires": 12,
+    "secteurs": {
+     "Commerces": 57,
+     "Bureaux": 43
+    },
+    "site": "https://www.arkea-reim.com/immobilier/pa_92423/scpi-momentime",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Royaume-Uni": 75,
+     "France": 25
+    },
+    "maj": "30/09/2026 · acquisition en Pologne (Radom) en 10/2026, hors répartition",
+    "remInoveaNote": "+1,00% depuis le 02/02/2025",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Arkéa Transition Europe",
+    "prix": 204,
+    "rdt": {
+     "2023": 8.16,
+     "2024": 8.25,
+     "2025": 7.6
+    },
+    "fraisGestion": 12,
+    "fraisSous": 12,
+    "remInovea": 7,
+    "pv": 0.51,
+    "immeubles": 65,
+    "locataires": 379,
+    "secteurs": {
+     "Bureaux": 39,
+     "Commerces": 26,
+     "Logistique / activités": 19,
+     "Santé": 9,
+     "Hôtellerie": 5,
+     "Éducation": 2
+    },
+    "site": "https://www.arkea-reim.com/immobilier/pa_89367/scpi-transitions-europe",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Espagne": 29,
+     "Allemagne": 22,
+     "Italie": 14,
+     "Pays-Bas": 11,
+     "Irlande": 10,
+     "Pologne": 6,
+     "Suisse": 5,
+     "Belgique": 3
+    },
+    "maj": "30/09/2026 · prix porté de 202 € à 204 € au 01/11/2026 · « Santé » = life science",
+    "remInoveaNote": "+1,00% depuis le 01/01/2025",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Corum Eurion",
+    "prix": 215,
+    "rdt": {
+     "2025": 5.73
+    },
+    "fraisGestion": 14.88,
+    "fraisSous": 12,
+    "remInovea": 7,
+    "pv": 0.49,
+    "immeubles": 55,
+    "locataires": 131,
+    "secteurs": {
+     "Bureaux": 72,
+     "Hôtellerie": 11,
+     "Commerces": 8,
+     "Logistique / activités": 8,
+     "Éducation": 1
+    },
+    "site": "https://www.corum.fr/nos-scpi/eurion/documents",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Pays-Bas": 27,
+     "Irlande": 19,
+     "France": 19,
+     "Italie": 14,
+     "Portugal": 8,
+     "Espagne": 6,
+     "Finlande": 6,
+     "Lettonie": 1
+    },
+    "maj": "30/09/2026",
+    "remInoveaNote": "+1,00% sur VL jusqu'au 31/12/2026",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Corum Origin",
+    "prix": 1135,
+    "rdt": {
+     "2022": 7.03,
+     "2023": 6.88,
+     "2024": 6.06,
+     "2025": 6.5
+    },
+    "fraisGestion": 14.88,
+    "fraisSous": 11.96,
+    "remInovea": 7,
+    "pv": 0.45,
+    "immeubles": 170,
+    "locataires": 444,
+    "secteurs": {
+     "Bureaux": 60,
+     "Commerces": 24,
+     "Hôtellerie": 8,
+     "Logistique / activités": 6,
+     "Santé": 1,
+     "Éducation": 1
+    },
+    "site": "https://www.corum.fr/nos-scpi/corum-origin/documents",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Pays-Bas": 28,
+     "Italie": 17,
+     "Irlande": 12,
+     "Espagne": 9,
+     "Finlande": 7,
+     "Belgique": 7,
+     "France": 7,
+     "Allemagne": 5,
+     "Lituanie": 2,
+     "Slovénie": 2,
+     "Portugal": 2,
+     "Estonie": 1,
+     "Lettonie": 1
+    },
+    "maj": "30/09/2026",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Corum USA",
+    "prix": 200,
+    "rdt": {
+     "2025": 7.7
+    },
+    "fraisGestion": 14.88,
+    "fraisSous": 12,
+    "remInovea": 7,
+    "pv": 0.45,
+    "immeubles": 6,
+    "locataires": 13,
+    "secteurs": {
+     "Santé": 55,
+     "Commerces": 45
+    },
+    "site": "https://www.corum.fr/nos-scpi/corum-usa/documents",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "États-Unis": 100
+    },
+    "maj": "30/09/2026",
+    "remInoveaNote": "",
+    "fraisGestionNote": "14,88% en zone euro et 19,08% hors zone euro",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Corum XL",
+    "prix": 195,
+    "rdt": {
+     "2025": 5.3
+    },
+    "fraisGestion": 14.88,
+    "fraisSous": 12,
+    "remInovea": 7.5,
+    "pv": 0.52,
+    "immeubles": 98,
+    "locataires": 251,
+    "secteurs": {
+     "Bureaux": 55,
+     "Commerces": 18,
+     "Hôtellerie": 14,
+     "Logistique / activités": 6,
+     "Santé": 4,
+     "Éducation": 2,
+     "Autres": 1
+    },
+    "site": "https://www.corum.fr/nos-scpi/corum-xl/documents",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Royaume-Uni": 54,
+     "Pologne": 21,
+     "Pays-Bas": 9,
+     "Irlande": 4,
+     "Espagne": 3,
+     "Italie": 3,
+     "Norvège": 2,
+     "Belgique": 1,
+     "Canada": 1,
+     "Portugal": 1,
+     "Allemagne": 1
+    },
+    "maj": "30/09/2026",
+    "remInoveaNote": "+1,00% sur VL jusqu'au 31/12/2026",
+    "fraisGestionNote": "14,88% en zone euro et 19,08% hors zone euro",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Fiducial Sélectipierre 2",
+    "prix": 773,
+    "rdt": {
+     "2022": 4.04,
+     "2023": 4.05,
+     "2024": 4.08,
+     "2025": 4.14
+    },
+    "fraisGestion": 10.2,
+    "fraisSous": 12,
+    "remInovea": 7,
+    "pv": 0.45,
+    "immeubles": 67,
+    "locataires": 251,
+    "secteurs": {
+     "Bureaux": 70.9,
+     "Commerces": 17.4,
+     "Résidentiel": 5.8,
+     "Hôtellerie": 4.5,
+     "Logistique / activités": 1.4
+    },
+    "site": "https://www.fiducial-gerance.fr/investir-en-scpi/nos-scpi/selectipierre-2-paris",
+    "paysDate": "30/09/2026 (Paris 74 %, IdF 19 %, régions 7 %)",
+    "pays": {
+     "France": 100
+    },
+    "maj": "30/09/2026",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Intergestion Cristal Life",
+    "prix": 210,
+    "rdt": {
+     "2022": 5.51,
+     "2023": 6.02,
+     "2024": 6.51,
+     "2025": 6.54
+    },
+    "fraisGestion": 13.2,
+    "fraisSous": 12,
+    "remInovea": 9,
+    "pv": 0.58,
+    "immeubles": 49,
+    "locataires": 66,
+    "secteurs": {
+     "Bureaux": 37.61,
+     "Commerces": 24.41,
+     "Santé": 20.0,
+     "Hôtellerie": 11.94,
+     "Logistique / activités": 6.04
+    },
+    "site": "https://www.inter-gestion.com/corpo/cristal-life",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "France": 54.06,
+     "Espagne": 17.37,
+     "Irlande": 13.95,
+     "Royaume-Uni": 4.08,
+     "Pays-Bas": 3.2,
+     "Pologne": 3.12,
+     "Estonie": 3.08,
+     "Italie": 1.14
+    },
+    "maj": "30/09/2026 · prix porté de 208 € à 210 € au 02/11/2026 · locataires = nombre de baux",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Intergestion Cristal Care",
+    "prix": 200,
+    "rdt": {},
+    "fraisGestion": 13.2,
+    "fraisSous": 12,
+    "remInovea": 9,
+    "pv": 0.58,
+    "immeubles": null,
+    "locataires": null,
+    "secteurs": {
+     "Santé": 100
+    },
+    "site": "https://www.inter-gestion.com/corpo/cristal-care",
+    "paysDate": "SCPI lancée en août 2026, sans patrimoine",
+    "pays": {
+     "International (non détaillé : Amérique du Nord, Europe)": 100
+    },
+    "maj": "08/2026",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Intergestion Cristal Rente",
+    "prix": 255.68,
+    "rdt": {
+     "2022": 5.05,
+     "2023": 5.0,
+     "2024": 5.06,
+     "2025": 5.0
+    },
+    "fraisGestion": 13.2,
+    "fraisSous": 12,
+    "remInovea": 9,
+    "pv": 0.58,
+    "immeubles": 151,
+    "locataires": 201,
+    "secteurs": {
+     "Commerces": 76.47,
+     "Restauration": 13.38,
+     "Autres": 10.15
+    },
+    "site": "https://www.inter-gestion.com/corpo/cristal-rente",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "France": 85.12,
+     "Espagne": 8.11,
+     "Irlande": 4.11,
+     "Pays-Bas": 2.66
+    },
+    "maj": "30/09/2026 · locataires = nombre de baux",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Kyanéos Pierre",
+    "prix": 224,
+    "rdt": {
+     "2025": 4.35
+    },
+    "fraisGestion": 8,
+    "fraisSous": 11,
+    "remInovea": 8,
+    "pv": 0.51,
+    "immeubles": 666,
+    "locataires": 5162,
+    "secteurs": {
+     "Résidentiel": 90.4,
+     "Commerces": 9.6
+    },
+    "site": "https://kyaneosam.com/kyaneos-pierre/",
+    "paysDate": "",
+    "pays": {
+     "France": 100
+    },
+    "maj": "30/09/2026 · locataires = nombre de lots",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Norma Capital NCAP Continent",
+    "prix": 210,
+    "rdt": {
+     "2025": 7.1
+    },
+    "fraisGestion": 14,
+    "fraisSous": 12,
+    "remInovea": 8,
+    "pv": 0.54,
+    "immeubles": 21,
+    "locataires": 22,
+    "secteurs": {
+     "Commerces": 77,
+     "Bureaux": 10,
+     "Éducation": 8,
+     "Logistique / activités": 5
+    },
+    "site": "https://www.normacapital.fr/nos-offres-grand-public/scpi-ncap-continent/",
+    "paysDate": "30/06/2026",
+    "pays": {
+     "Royaume-Uni": 57,
+     "Espagne": 36,
+     "Allemagne": 7
+    },
+    "maj": "30/06/2026",
+    "remInoveaNote": "+0,50% sur PP et usufruit ; +1,00% sur la NP jusqu'au 31/12/2026",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Norma Capital NCAP Education Santé",
+    "prix": 202,
+    "rdt": {
+     "2024": 4.78,
+     "2025": 4.52
+    },
+    "fraisGestion": 12,
+    "fraisSous": 10,
+    "remInovea": 7.5,
+    "pv": 0.48,
+    "immeubles": 56,
+    "locataires": 72,
+    "secteurs": {
+     "Santé / éducation": 54,
+     "Commerces": 23,
+     "Bureaux": 22,
+     "Logistique / activités": 1
+    },
+    "site": "https://www.normacapital.fr/nos-offres-grand-public/scpi-ncap-education-sante/",
+    "paysDate": "30/06/2026",
+    "pays": {
+     "France": 73,
+     "Europe (non détaillé : Espagne, Royaume-Uni, Allemagne)": 27
+    },
+    "maj": "30/06/2026",
+    "remInoveaNote": "+1,00% sur la NP jusqu'au 31/12/2026",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Norma Capital NCAP Regions",
+    "prix": 682,
+    "rdt": {
+     "2022": 5.71,
+     "2023": 6.01,
+     "2024": 5.72,
+     "2025": 5.72
+    },
+    "fraisGestion": 12,
+    "fraisSous": 10,
+    "remInovea": 7.5,
+    "pv": 0.51,
+    "immeubles": 183,
+    "locataires": 427,
+    "secteurs": {
+     "Bureaux": 56,
+     "Commerces": 30,
+     "Logistique / activités": 14
+    },
+    "site": "https://www.normacapital.fr/nos-offres-grand-public/scpi-vendome-regions/",
+    "paysDate": "30/06/2026",
+    "pays": {
+     "France": 100
+    },
+    "maj": "30/06/2026",
+    "remInoveaNote": "+0,50% sur PP et usufruit ; +1,00% sur la NP jusqu'au 31/12/2026",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Perial Opportunité Europe",
+    "prix": 44,
+    "rdt": {
+     "2025": 6.1
+    },
+    "fraisGestion": 12,
+    "fraisSous": 11.4,
+    "remInovea": 9,
+    "pv": 0.58,
+    "immeubles": 123,
+    "locataires": 286,
+    "secteurs": {
+     "Bureaux": 46.9,
+     "Hôtellerie": 27.8,
+     "Commerces": 18.0,
+     "Santé / éducation": 4.7,
+     "Logistique / activités": 2.5,
+     "Autres": 0.1
+    },
+    "site": "https://www.perial.com/scpi/perial-opportunites-europe",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "France": 58.2,
+     "Pays-Bas": 14.1,
+     "Espagne": 13.0,
+     "Allemagne": 12.3,
+     "Italie": 2.4
+    },
+    "maj": "30/09/2026 · locataires = nombre de baux · prix divisé par 20 au 01/01/2026",
+    "remInoveaNote": "depuis le 01/10/25",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Perial PF Grand Paris",
+    "prix": 169,
+    "rdt": {
+     "2024": 5.1,
+     "2025": 4.8
+    },
+    "fraisGestion": 12,
+    "fraisSous": 11.4,
+    "remInovea": 7,
+    "pv": 0.45,
+    "immeubles": 82,
+    "locataires": 278,
+    "secteurs": {
+     "Bureaux": 94.9,
+     "Logistique / activités": 2.1,
+     "Hôtellerie": 1.8,
+     "Commerces": 1.2
+    },
+    "site": "https://www.perial.com/scpi/perial-grand-paris",
+    "paysDate": "30/09/2026 (région parisienne 77 %, Paris 19,7 %, régions 3,3 %)",
+    "pays": {
+     "France": 100
+    },
+    "maj": "30/09/2026 · locataires = nombre de baux · souscription fermée, prix d'exécution au 30/10/2026 (175 € au 30/09/2026)",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Perial PF Hospitalité Europe",
+    "prix": 181,
+    "rdt": {
+     "2025": 4.11
+    },
+    "fraisGestion": 10.8,
+    "fraisSous": 10.2,
+    "remInovea": 7,
+    "pv": 0.45,
+    "immeubles": 29,
+    "locataires": 29,
+    "secteurs": {
+     "Santé / éducation": 60.7,
+     "Hôtellerie": 38.9,
+     "Autres": 0.5
+    },
+    "site": "https://www.perial.com/scpi/perial-hospitalite-europe",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Allemagne": 65.9,
+     "Espagne": 18.0,
+     "Italie": 12.2,
+     "Pays-Bas": 3.9
+    },
+    "maj": "30/09/2026 · locataires = nombre de baux",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Perial PFO2",
+    "prix": 60,
+    "rdt": {
+     "2024": 4.91,
+     "2025": 4.65
+    },
+    "fraisGestion": 13.8,
+    "fraisSous": 10.2,
+    "remInovea": 7,
+    "pv": 0.45,
+    "immeubles": 134,
+    "locataires": 469,
+    "secteurs": {
+     "Bureaux": 84.7,
+     "Hôtellerie": 6.3,
+     "Santé / éducation": 5.3,
+     "Commerces": 2.8,
+     "Logistique / activités": 0.9
+    },
+    "site": "https://www.perial.com/scpi/perial-o2",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "France": 75.9,
+     "Pays-Bas": 10.1,
+     "Allemagne": 4.5,
+     "Italie": 4.1,
+     "Belgique": 2.4,
+     "Portugal": 1.6,
+     "Espagne": 1.4
+    },
+    "maj": "30/09/2026 · locataires = nombre de baux · souscription fermée, prix d'exécution au 30/10/2026 (65 € au 30/09/2026)",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Sofidy Europe Invest",
+    "prix": 235,
+    "rdt": {
+     "2022": 4.65,
+     "2023": 4.71,
+     "2024": 5.2,
+     "2025": 5.41
+    },
+    "fraisGestion": 14.4,
+    "fraisSous": 10.8,
+    "remInovea": 6.75,
+    "pv": 0.43,
+    "immeubles": 38,
+    "locataires": 371,
+    "secteurs": {
+     "Commerces": 41.0,
+     "Bureaux": 35.1,
+     "Hôtellerie": 19.2,
+     "Logistique / activités": 4.6
+    },
+    "site": "https://www.sofidy.com/solutions/sofidy-europe-invest/#documentation",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Espagne": 33.8,
+     "Pays-Bas": 32.9,
+     "Allemagne": 12.8,
+     "Royaume-Uni": 9.6,
+     "Irlande": 9.2,
+     "Belgique": 1.7
+    },
+    "maj": "30/09/2026 · locataires = unités locatives · taux de distribution brut de fiscalité étrangère (4,70 % net en 2025)",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Sofidy Immorente",
+    "prix": 340,
+    "rdt": {
+     "2023": 5,
+     "2024": 5.04,
+     "2025": 5
+    },
+    "fraisGestion": 12,
+    "fraisSous": 12,
+    "remInovea": 9,
+    "pv": 0.58,
+    "immeubles": 976,
+    "locataires": 3266,
+    "secteurs": {
+     "Commerces": 51.4,
+     "Bureaux": 35.7,
+     "Autres": 13.0
+    },
+    "site": "https://www.sofidy.com/solutions/immorente/#documentation",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "France": 78.9,
+     "Pays-Bas": 8.3,
+     "Allemagne": 4.1,
+     "Royaume-Uni": 3.2,
+     "Belgique": 2.9,
+     "Italie": 1.1,
+     "Irlande": 0.6,
+     "Espagne": 0.5,
+     "Reste de l'Europe": 0.5
+    },
+    "maj": "30/09/2026 · locataires = unités locatives",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Sogenial Cœur d'Europe",
+    "prix": 204,
+    "rdt": {
+     "2024": 6.02,
+     "2025": 6.25
+    },
+    "fraisGestion": 12,
+    "fraisSous": 12,
+    "remInovea": 8.5,
+    "pv": 0.58,
+    "immeubles": 44,
+    "locataires": 136,
+    "secteurs": {
+     "Commerces": 44.28,
+     "Logistique / activités": 27.34,
+     "Bureaux": 25.34,
+     "Santé / éducation": 3.04
+    },
+    "site": "https://www.sogenial.fr/societe/scpi-coeur-deurope/",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Espagne": 40.6,
+     "Portugal": 31.7,
+     "Belgique": 15.4,
+     "Allemagne": 12.3
+    },
+    "maj": "30/09/2026",
+    "remInoveaNote": "+0,50% jusqu'au 31/12/2027",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "Sogenial Cœur de Régions",
+    "prix": 664,
+    "rdt": {
+     "2023": 6.2,
+     "2024": 6.2,
+     "2025": 6.2
+    },
+    "fraisGestion": 12,
+    "fraisSous": 12,
+    "remInovea": 8.5,
+    "pv": 0.58,
+    "immeubles": 97,
+    "locataires": 203,
+    "secteurs": {
+     "Bureaux": 45.01,
+     "Commerces": 32.96,
+     "Logistique / activités": 20.81,
+     "Santé / éducation": 1.18,
+     "Autres": 0.04
+    },
+    "site": "https://www.sogenial.fr/societe/scpi-coeur-des-regions/",
+    "paysDate": "30/09/2026 (régions 86 %, IdF 14 %)",
+    "pays": {
+     "France": 100
+    },
+    "maj": "30/09/2026 · absorption de Cœur d'Avenir effective (confirmée par Alexandre le 01/12/2026), patrimoine absorbé non repris avant le prochain bulletin",
+    "remInoveaNote": "+0,50% jusqu'au 31/12/2027",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   },
+   {
+    "nom": "SwissLife ESG Pierre Capitale",
+    "prix": 188,
+    "rdt": {
+     "2025": 5.05
+    },
+    "fraisGestion": 12,
+    "fraisSous": 12,
+    "remInovea": 7,
+    "pv": 0.45,
+    "immeubles": 10,
+    "locataires": 15,
+    "secteurs": {
+     "Bureaux": 28.81,
+     "Logistique / activités": 27.75,
+     "Hôtellerie": 17.22,
+     "Loisirs / services": 15.01,
+     "Commerces": 11.21
+    },
+    "site": "https://fr.swisslife-am.com/fr/particuliers/documentation/scpi-pierre-capitale.html",
+    "paysDate": "30/09/2026",
+    "pays": {
+     "Allemagne": 52.58,
+     "France": 47.42
+    },
+    "maj": "30/09/2026",
+    "remInoveaNote": "",
+    "fraisGestionNote": "",
+    "grille": "2026-04-17"
+   }
+  ],
+  "contrats": [
+   {
+    "nom": "SELENCIA MyPGA",
+    "assureur": "Selencia",
+    "type": "av",
+    "frais": 4.5,
+    "mode": "frais",
+    "retenue": 0.24,
+    "remInovea": null,
+    "remCons": null,
+    "gestion": "",
+    "maj": "17/04/2026 (grille INOVEA)",
+    "fg": 0.8,
+    "riG": null,
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 0,80% à 1,60% (selon pack sélectionné) UC : 0,80% à 1,60% (selon pack sélectionné) +Frais de gestion des UC souscrites (tableau fourni par la compagnie Selencia) | PV sur encours : fond euros 0,01 ; UC faiblement margée (ETF, monétaire…) 0,03 ; UC (hors UC SEI) 0,08 ; UC SEI 0,12 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "rcG": null
+   },
+   {
+    "nom": "SELENCIA PER Zen",
+    "assureur": "Selencia",
+    "type": "per",
+    "frais": 4.5,
+    "mode": "frais",
+    "retenue": 0.24,
+    "remInovea": null,
+    "remCons": null,
+    "gestion": "",
+    "maj": "17/04/2026 (grille INOVEA)",
+    "fg": 1,
+    "riG": 0.45,
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 0,8% UC : 1% + Frais de gestion des UC souscrites (selon tableau des UC fourni par la compagnie Selencia) | PV sur encours : fond euros 0,0 ; UC faiblement margée (ETF, monétaire…) 0,0 ; UC (hors UC SEI) 0,05 ; UC SEI 0,05 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "rcG": null
+   },
+   {
+    "nom": "SWISSLIFE PER EXPERT",
+    "assureur": "Swiss Life",
+    "type": "per",
+    "frais": 4.95,
+    "mode": "frais",
+    "retenue": 0.24,
+    "remInovea": null,
+    "remCons": null,
+    "gestion": "",
+    "maj": "17/04/2026 (grille INOVEA)",
+    "fg": null,
+    "riG": null,
+    "ferme": true,
+    "grille": "2026-04-17",
+    "notes": "PV sur encours : fond euros 0,0 ; UC faiblement margée (ETF, monétaire…) 0,0 ; UC (hors UC SEI) 0,05 ; UC SEI 0,05 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "rcG": null
+   },
+   {
+    "nom": "SWISSLIFE STRATEGIC PREMIUM",
+    "assureur": "Swiss Life",
+    "type": "av",
+    "frais": 4.75,
+    "mode": "frais",
+    "retenue": 0.24,
+    "remInovea": null,
+    "remCons": null,
+    "gestion": "",
+    "maj": "17/04/2026 (grille INOVEA)",
+    "fg": 0.96,
+    "riG": 0.51,
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 0,65% UC : 0,96% + Frais de gestion des UC souscrites (selon tableau des UC fourni par la compagnie Swiss Life) | PV sur encours : fond euros 0,01 ; UC faiblement margée (ETF, monétaire…) 0,03 ; UC (hors UC SEI) 0,08 ; UC SEI 0,12 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "rcG": null
+   },
+   {
+    "nom": "CORUM LIFE",
+    "assureur": "Corum Life",
+    "type": "av",
+    "frais": 0,
+    "mode": "fixe",
+    "retenue": 0,
+    "remInovea": null,
+    "remCons": 3.2,
+    "gestion": "",
+    "maj": "01/12/2026 (grille INOVEA)",
+    "fg": 0,
+    "riG": null,
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 0,60% UC : 0% +Frais de gestion des UC souscrites (tableau fourni par la compagnie Corum) | PV sur encours : fond euros 0,01 ; UC 0,04 ; UC faiblement margée (SCPI) 0,0 | PV par support : SCPI ORIGIN - EURION - XL 0,45 ; BUTLER ENTREPRISE 0,19 ; ROSETTA 0,2 ; BCO - BEHY 0,15 ; CORUM EUROLIFE - TELLIA - VISIO - SIENNA OBLIG VERTES ISR - SIENNA SOLIDAIRE ISR 0,0",
+    "rcG": null
+   },
+   {
+    "nom": "ERES LA VIE",
+    "assureur": "Eres",
+    "type": "av",
+    "frais": 4.8,
+    "retenue": 0.24,
+    "fg": 1,
+    "riG": 1,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 2,3% UC : 1% en gestion libre 0,85% si gestion pilotée +Frais de gestion des UC souscrites (tableau fourni par la compagnie Eres) | PV sur encours : fond euros 0,01 ; UC faiblement margée (ETF, monétaire…) 0,03 ; UC (hors UC SEI) 0,08 ; UC SEI 0,12 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   },
+   {
+    "nom": "SWISSLIFE PER IN",
+    "assureur": "Swiss Life",
+    "type": "per",
+    "frais": 4.75,
+    "retenue": 0.24,
+    "fg": 0.96,
+    "riG": 0.1,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 0,65% UC : 0,96% + Frais de gestion des UC souscrites (selon tableau des UC fourni par la compagnie Swiss Life) | PV sur encours : fond euros 0,0 ; UC faiblement margée (ETF, monétaire…) 0,0 ; UC (hors UC SEI) 0,05 ; UC SEI 0,05 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   },
+   {
+    "nom": "CORUM PER LIFE",
+    "assureur": "Corum Life",
+    "type": "per",
+    "frais": 0,
+    "retenue": 0,
+    "fg": 0,
+    "riG": null,
+    "maj": "01/12/2026 (grille INOVEA)",
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 0,60% UC : 0% +Frais de gestion des UC souscrites (tableau fourni par la compagnie Corum) | PV sur encours : fond euros 0,01 ; UC 0,04 ; UC faiblement margée (SCPI) 0,0 | PV par support : SCPI ORIGIN - EURION - XL 0,45 ; BUTLER ENTREPRISE 0,19 ; ROSETTA 0,2 ; BCO - BEHY 0,15 ; CORUM EUROLIFE - TELLIA - VISIO - SIENNA OBLIG VERTES ISR - SIENNA SOLIDAIRE ISR 0,0",
+    "mode": "fixe",
+    "remInovea": null,
+    "remCons": 3.2,
+    "rcG": null
+   },
+   {
+    "nom": "ERES PER BY SPIRICA",
+    "assureur": "Spirica",
+    "type": "per",
+    "frais": 4.8,
+    "retenue": 0.24,
+    "fg": 1,
+    "riG": 1,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 2,3% UC : 1% en gestion libre 0,85% si gestion pilotée +Frais de gestion des UC souscrites (tableau fourni par la compagnie Eres) | PV sur encours : fond euros 0,0 ; UC faiblement margée (ETF, monétaire…) 0,0 ; UC (hors UC SEI) 0,05 ; UC SEI 0,05 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   },
+   {
+    "nom": "ERES PER BY SWISSLIFE",
+    "assureur": "Swiss Life",
+    "type": "per",
+    "frais": 4.8,
+    "retenue": 0.24,
+    "fg": 1,
+    "riG": 1,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 1% UC : 1% en gestion libre 0,9% si gestion pilotée +Frais de gestion des UC souscrites (tableau fourni par la compagnie Eres) | PV sur encours : fond euros 0,0 ; UC faiblement margée (ETF, monétaire…) 0,0 ; UC (hors UC SEI) 0,05 ; UC SEI 0,05 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   },
+   {
+    "nom": "SWISSLIFE CAPI STRATEGIC PREMIUM",
+    "assureur": "Swiss Life",
+    "type": "capi",
+    "frais": 4.75,
+    "retenue": 0.24,
+    "fg": 0.96,
+    "riG": 0.51,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 0,65% UC : 0,96% + Frais de gestion des UC souscrites (selon tableau des UC fourni par la compagnie Swiss Life) | PV sur encours : fond euros 0,01 ; UC faiblement margée (ETF, monétaire…) 0,03 ; UC (hors UC SEI) 0,08 ; UC SEI 0,12 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   },
+   {
+    "nom": "SELENCIA PGA CAPI",
+    "assureur": "Selencia",
+    "type": "capi",
+    "frais": 4.5,
+    "retenue": 0.24,
+    "fg": 1,
+    "riG": 0.45,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 0,80% UC : 1,00% +Frais de gestion des UC souscrites (tableau fourni par la compagnie Selencia) | PV sur encours : fond euros 0,01 ; UC faiblement margée (ETF, monétaire…) 0,03 ; UC (hors UC SEI) 0,08 ; UC SEI 0,12 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   },
+   {
+    "nom": "CORUM CAPI",
+    "assureur": "Corum Life",
+    "type": "capi",
+    "frais": 0,
+    "retenue": 0,
+    "fg": 0,
+    "riG": null,
+    "maj": "01/12/2026 (grille INOVEA)",
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 0,60% UC : 0% +Frais de gestion des UC souscrites (tableau fourni par la compagnie Corum) | PV sur encours : fond euros 0,01 ; UC 0,04 ; UC faiblement margée (SCPI) 0,0 | PV par support : SCPI ORIGIN - EURION - XL 0,45 ; BUTLER ENTREPRISE 0,19 ; ROSETTA 0,2 ; BCO - BEHY 0,15 ; CORUM EUROLIFE - TELLIA - VISIO - SIENNA OBLIG VERTES ISR - SIENNA SOLIDAIRE ISR 0,0",
+    "mode": "fixe",
+    "remInovea": null,
+    "remCons": 3.2,
+    "rcG": null
+   },
+   {
+    "nom": "ERES SÉLECTION",
+    "assureur": "Eres",
+    "type": "es",
+    "frais": 5,
+    "retenue": 0.74,
+    "fg": 1,
+    "riG": 1,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": false,
+    "grille": "2026-04-17",
+    "notes": "Frais de gestion : Fonds € : 2,3% UC : 1% en gestion libre 0,85% si gestion pilotée +Frais de gestion des UC souscrites (tableau fourni par la compagnie Eres) | PV sur encours : fond euros 0,0 ; UC faiblement margée (ETF, monétaire…) 0,0 ; UC (hors UC SEI) 0,05 ; UC SEI 0,05 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 % · compagnie 0,5 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   },
+   {
+    "nom": "ABEILLE ÉPARGNE ACTIVE",
+    "assureur": "Abeille Assurances",
+    "type": "av",
+    "frais": 4.9,
+    "retenue": 0.24,
+    "fg": null,
+    "riG": null,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": true,
+    "grille": "2026-04-17",
+    "notes": "PV sur encours : fond euros 0,02 ; UC (hors UC SEI) 0,1 ; UC SEI 0,1 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   },
+   {
+    "nom": "ABEILLE CAPITALISATION ACTIVE",
+    "assureur": "Abeille Assurances",
+    "type": "capi",
+    "frais": 4.9,
+    "retenue": 0.24,
+    "fg": null,
+    "riG": null,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": true,
+    "grille": "2026-04-17",
+    "notes": "PV sur encours : fond euros 0,02 ; UC (hors UC SEI) 0,1 ; UC SEI 0,1 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   },
+   {
+    "nom": "ABEILLE RETRAITE PLURIELLE",
+    "assureur": "Abeille Assurances",
+    "type": "per",
+    "frais": 4.9,
+    "retenue": 0.24,
+    "fg": null,
+    "riG": null,
+    "maj": "17/04/2026 (grille INOVEA)",
+    "ferme": true,
+    "grille": "2026-04-17",
+    "notes": "PV sur encours : fond euros 0,01 ; UC (hors UC SEI) 0,05 ; UC SEI 0,05 | Incompressibles : équipe Ambassadeur 0,24 % · Ambassadeur 0,4 %",
+    "mode": "frais",
+    "remInovea": null,
+    "remCons": null,
+    "rcG": null
+   }
+  ],
+  "supports": [
+   {
+    "nom": "Fonds euros du contrat",
+    "isin": "",
+    "type": "euro",
+    "sri": 1,
+    "frais": null,
+    "sfdr": "",
+    "contrats": "*",
+    "maj": ""
+   },
+   {
+    "nom": "Fonds euros boosté",
+    "isin": "",
+    "type": "euro",
+    "sri": 1,
+    "frais": null,
+    "sfdr": "",
+    "contrats": "*",
+    "maj": ""
+   },
+   {
+    "nom": "SEI Euro Balanced",
+    "isin": "IE00BF2N0348",
+    "type": "uc",
+    "sri": 3,
+    "frais": null,
+    "sfdr": "",
+    "contrats": "*",
+    "maj": "19/12/2025"
+   },
+   {
+    "nom": "SEI Euro Growth",
+    "isin": "IE00BF2N0561",
+    "type": "uc",
+    "sri": 3,
+    "frais": null,
+    "sfdr": "",
+    "contrats": "*",
+    "maj": "19/12/2025"
+   },
+   {
+    "nom": "SEI Euro Aggressive",
+    "isin": "IE00BF2N0785",
+    "type": "uc",
+    "sri": 3,
+    "frais": null,
+    "sfdr": "",
+    "contrats": "*",
+    "maj": "19/12/2025"
+   }
+  ]
+ },
+ "remuneration": {
+  "source": "Remuneration_Gamme_INOVEA_2026.xlsx (fichier transmis le 01/12/2026, pied de page 17.04.2026) ; Cœur d'avenir passée en SCPI fermée le 01/12/2026 (absorbée par Cœur de Régions)",
+  "maj": "01/12/2026",
+  "scpi": [
+   {
+    "inovea": "Corum Eurion",
+    "fraisSous": 12.0,
+    "fraisGestion": 14.88,
+    "fraisGestionNote": "",
+    "remInovea": 7.0,
+    "remInoveaNote": "+1,00% sur VL jusqu'au 31/12/2026",
+    "remInoveaEncours": 0.21,
+    "pv": 0.49,
+    "ouverte": true
+   },
+   {
+    "inovea": "Corum XL",
+    "fraisSous": 12.0,
+    "fraisGestion": 14.88,
+    "fraisGestionNote": "14,88% en zone euro et 19,08% hors zone euro",
+    "remInovea": 7.5,
+    "remInoveaNote": "+1,00% sur VL jusqu'au 31/12/2026",
+    "remInoveaEncours": null,
+    "pv": 0.52,
+    "ouverte": true
+   },
+   {
+    "inovea": "Corum Origin",
+    "fraisSous": 11.96,
+    "fraisGestion": 14.88,
+    "fraisGestionNote": "",
+    "remInovea": 7.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.45,
+    "ouverte": true
+   },
+   {
+    "inovea": "Corum USA",
+    "fraisSous": 12.0,
+    "fraisGestion": 14.88,
+    "fraisGestionNote": "14,88% en zone euro et 19,08% hors zone euro",
+    "remInovea": 7.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.45,
+    "ouverte": true
+   },
+   {
+    "inovea": "Cristal Rente",
+    "fraisSous": 12.0,
+    "fraisGestion": 13.2,
+    "fraisGestionNote": "",
+    "remInovea": 9.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.58,
+    "ouverte": true
+   },
+   {
+    "inovea": "Cristal Care",
+    "fraisSous": 12.0,
+    "fraisGestion": 13.2,
+    "fraisGestionNote": "",
+    "remInovea": 9.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.58,
+    "ouverte": true
+   },
+   {
+    "inovea": "Cristal Life",
+    "fraisSous": 12.0,
+    "fraisGestion": 13.2,
+    "fraisGestionNote": "",
+    "remInovea": 9.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.58,
+    "ouverte": true
+   },
+   {
+    "inovea": "Vendôme Régions",
+    "fraisSous": 10.0,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 7.5,
+    "remInoveaNote": "+0,50% sur PP et usufruit ; +1,00% sur la NP jusqu'au 31/12/2026",
+    "remInoveaEncours": null,
+    "pv": 0.51,
+    "ouverte": true
+   },
+   {
+    "inovea": "NCAP Education santé",
+    "fraisSous": 10.0,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 7.5,
+    "remInoveaNote": "+1,00% sur la NP jusqu'au 31/12/2026",
+    "remInoveaEncours": null,
+    "pv": 0.48,
+    "ouverte": true
+   },
+   {
+    "inovea": "NCAP Continent",
+    "fraisSous": 12.0,
+    "fraisGestion": 14.0,
+    "fraisGestionNote": "",
+    "remInovea": 8.0,
+    "remInoveaNote": "+0,50% sur PP et usufruit ; +1,00% sur la NP jusqu'au 31/12/2026",
+    "remInoveaEncours": null,
+    "pv": 0.54,
+    "ouverte": true
+   },
+   {
+    "inovea": "Kyaneos Pierre",
+    "fraisSous": 11.0,
+    "fraisGestion": 8.0,
+    "fraisGestionNote": "",
+    "remInovea": 8.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.51,
+    "ouverte": true
+   },
+   {
+    "inovea": "Kyaneos Denormandie V",
+    "fraisSous": 12.0,
+    "fraisGestion": 10.0,
+    "fraisGestionNote": "",
+    "remInovea": 9.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.58,
+    "ouverte": true
+   },
+   {
+    "inovea": "Activ Immo",
+    "fraisSous": 12.72,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 8.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.51,
+    "ouverte": true
+   },
+   {
+    "inovea": "Comète",
+    "fraisSous": 12.0,
+    "fraisGestion": 13.2,
+    "fraisGestionNote": "",
+    "remInovea": 8.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.51,
+    "ouverte": true
+   },
+   {
+    "inovea": "PFO2",
+    "fraisSous": 10.2,
+    "fraisGestion": 13.8,
+    "fraisGestionNote": "",
+    "remInovea": 7.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.45,
+    "ouverte": true
+   },
+   {
+    "inovea": "PF Hospitalité Europe",
+    "fraisSous": 10.2,
+    "fraisGestion": 10.8,
+    "fraisGestionNote": "",
+    "remInovea": 7.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.45,
+    "ouverte": true
+   },
+   {
+    "inovea": "PFO",
+    "fraisSous": 11.4,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 9.0,
+    "remInoveaNote": "depuis le 01/10/25",
+    "remInoveaEncours": null,
+    "pv": 0.58,
+    "ouverte": true
+   },
+   {
+    "inovea": "PF Grand Paris",
+    "fraisSous": 11.4,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 7.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.45,
+    "ouverte": true
+   },
+   {
+    "inovea": "Pierre Capitale",
+    "fraisSous": 12.0,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 7.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.45,
+    "ouverte": true
+   },
+   {
+    "inovea": "Sélectipierre 2",
+    "fraisSous": 12.0,
+    "fraisGestion": 10.2,
+    "fraisGestionNote": "",
+    "remInovea": 7.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.45,
+    "ouverte": true
+   },
+   {
+    "inovea": "Transitions Europe",
+    "fraisSous": 12.0,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 7.0,
+    "remInoveaNote": "+1,00% depuis le 01/01/2025",
+    "remInoveaEncours": null,
+    "pv": 0.51,
+    "ouverte": true
+   },
+   {
+    "inovea": "Momentime",
+    "fraisSous": 12.0,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 7.0,
+    "remInoveaNote": "+1,00% depuis le 02/02/2025",
+    "remInoveaEncours": null,
+    "pv": 0.51,
+    "ouverte": true
+   },
+   {
+    "inovea": "Immorente",
+    "fraisSous": 12.0,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 9.0,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.58,
+    "ouverte": true
+   },
+   {
+    "inovea": "Sofidy Europe Invest",
+    "fraisSous": 10.8,
+    "fraisGestion": 14.4,
+    "fraisGestionNote": "",
+    "remInovea": 6.75,
+    "remInoveaNote": "",
+    "remInoveaEncours": null,
+    "pv": 0.43,
+    "ouverte": true
+   },
+   {
+    "inovea": "Cœur de Régions",
+    "fraisSous": 12.0,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 8.5,
+    "remInoveaNote": "+0,50% jusqu'au 31/12/2027",
+    "remInoveaEncours": null,
+    "pv": 0.58,
+    "ouverte": true
+   },
+   {
+    "inovea": "Cœur d'Europe",
+    "fraisSous": 12.0,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 8.5,
+    "remInoveaNote": "+0,50% jusqu'au 31/12/2027",
+    "remInoveaEncours": null,
+    "pv": 0.58,
+    "ouverte": true
+   }
+  ],
+  "contrats": [
+   {
+    "nom": "Stratégic Premium",
+    "type": "av",
+    "fraisTxt": "Jusqu'à 4,75%",
+    "fgTxt": "Fonds € : 0,65% UC : 0,96% + Frais de gestion des UC souscrites (selon tableau des UC fourni par la compagnie Swiss Life)",
+    "riTxt": "Jusqu'à 4,75%",
+    "riGTxt": "Fonds € : 0,05% UC : 0,51% +100% des rétrocesssions financières sur les UC souscrites (selon tableau des UC fourni par la compagnie Swiss Life)",
+    "deMax": 4.75,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.01,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.03,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.08,
+     "Partie du contrat investie en UC SEI": 0.12
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "MyPGA",
+    "type": "av",
+    "fraisTxt": "Jusqu'à 4,50%",
+    "fgTxt": "Fonds € : 0,80% à 1,60% (selon pack sélectionné) UC : 0,80% à 1,60% (selon pack sélectionné) +Frais de gestion des UC souscrites (tableau fourni par la compagnie Selencia)",
+    "riTxt": "Jusqu'à 4,50%",
+    "riGTxt": "Entre 0,29% et 0,85% selon les packs et les supports + 100% des rétrocesssions financières sur les UC souscrites (selob tableau des UC fourni par la compagnie Selencia)",
+    "deMax": 4.5,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.01,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.03,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.08,
+     "Partie du contrat investie en UC SEI": 0.12
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "Corum Life",
+    "type": "av",
+    "fraisTxt": "CORUM Eurolife : 0% BCO : 5% CORUM BEHY : 5% CORUM Butler Entreprises : 5% CORUM Tellia : 0% CORUM Visio : 0% CORUM Rosetta : 6,2% Sienna Obligations Vertes ISR : 0% Sienna Solidaire ISR : 0% CORUM Origin : 12% CORUM XL: 12% CORUM Eurion :12%",
+    "fgTxt": "Fonds € : 0,60% UC : 0% +Frais de gestion des UC souscrites (tableau fourni par la compagnie Corum)",
+    "riTxt": "CORUM Eurolife : 0% BCO : 2,38% CORUM BEHY : 2,38% CORUM Butler Entreprises : 3% CORUM Tellia : 0% CORUM Visio : 0% CORUM Rosetta : 2,88% Sienna Obligations Vertes ISR : 0% Sienna Solidaire ISR : 0% CORUM Origin : 7% CORUM XL: 7% CORUM Eurion : 7%",
+    "riGTxt": "CORUM Eurolife : 0,25% BCO : 0,75% CORUM BEHY : 0,6% CORUM Butler Entreprises : 0,5% CORUM Tellia : 0,6% CORUM Visio : 0,5% CORUM Rosetta : 0,6% Sienna Obligations Vertes ISR : 0,2% Sienna Solidaire ISR : 0,2% CORUM Origin : 0% CORUM XL: 0% CORUM Eurion : 0%",
+    "deMax": null,
+    "incCie": null,
+    "incEq": null,
+    "incAmb": null,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.01,
+     "Partie du contrat investie en UC": 0.04,
+     "Partie du contrat investie en UC faiblement margée (SCPI)": 0.0
+    },
+    "pvSup": {
+     "SCPI ORIGIN - EURION - XL": 0.45,
+     "BUTLER ENTREPRISE": 0.19,
+     "ROSETTA": 0.2,
+     "BCO - BEHY": 0.15,
+     "CORUM EUROLIFE - TELLIA - VISIO - SIENNA OBLIG VERTES ISR - SIENNA SOLIDAIRE ISR": 0.0
+    }
+   },
+   {
+    "nom": "Eres la vie",
+    "type": "av",
+    "fraisTxt": "Jusqu'à 4,80%",
+    "fgTxt": "Fonds € : 2,3% UC : 1% en gestion libre 0,85% si gestion pilotée +Frais de gestion des UC souscrites (tableau fourni par la compagnie Eres)",
+    "riTxt": "Jusqu'à 4,80%",
+    "riGTxt": "Fonds € : 0,2% UC SEI : 1,5% UC : 1% UC EN GESTION PILOTEE : 1,4% SCPI : encours : 0,2% dividende : 8%",
+    "deMax": 4.8,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.01,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.03,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.08,
+     "Partie du contrat investie en UC SEI": 0.12
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "PER In",
+    "type": "per",
+    "fraisTxt": "Jusqu'à 4,75%",
+    "fgTxt": "Fonds € : 0,65% UC : 0,96% + Frais de gestion des UC souscrites (selon tableau des UC fourni par la compagnie Swiss Life)",
+    "riTxt": "Si Prime Unique : Fonds € : taux de frais client appliqué UC : 3,25% + taux de frais client appliqué Si Prime Périodique : Année 1 à 4 : Fonds € : taux de frais d'entrée appliqué UC : 9% + taux de frais d'entrée appliqué Année 5 et suivantes : Fonds € : taux de frais d'entrée appliqué UC : taux de frais d'entrée appliqué",
+    "riGTxt": "Fonds € : 0% UC : 0,10% + 65% des rétrocessions financières des UC souscrites (selon tableau fourni par la compagnie Swiss Life)",
+    "deMax": null,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.0,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.0,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.05,
+     "Partie du contrat investie en UC SEI": 0.05
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "PER Zen",
+    "type": "per",
+    "fraisTxt": "Jusqu'à 4,50%",
+    "fgTxt": "Fonds € : 0,8% UC : 1% + Frais de gestion des UC souscrites (selon tableau des UC fourni par la compagnie Selencia)",
+    "riTxt": "Jusqu'à 4,50%",
+    "riGTxt": "Fonds € : 0,3% UC : 0,45% + rétrocessions financières en fonction des catégories d'UC définies par la compagnie (selon tableau fourni par la compagnie Selencia)",
+    "deMax": 4.5,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.0,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.0,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.05,
+     "Partie du contrat investie en UC SEI": 0.05
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "Corum PER life",
+    "type": "per",
+    "fraisTxt": "CORUM Eurolife : 0% BCO : 5% CORUM BEHY : 5% CORUM Butler Entreprises : 5% CORUM Tellia : 0% CORUM Visio : 0% CORUM Rosetta : 6,2% Sienna Obligations Vertes ISR : 0% Sienna Solidaire ISR : 0% CORUM Origin : 12% CORUM XL: 12% CORUM Eurion :12%",
+    "fgTxt": "Fonds € : 0,60% UC : 0% +Frais de gestion des UC souscrites (tableau fourni par la compagnie Corum)",
+    "riTxt": "CORUM Eurolife : 0% BCO : 2,38% CORUM BEHY : 2,38% CORUM Butler Entreprises : 3% CORUM Tellia : 0% CORUM Visio : 0% CORUM Rosetta : 2,88% Sienna Obligations Vertes ISR : 0% Sienna Solidaire ISR : 0% CORUM Origin : 7% CORUM XL: 7% CORUM Eurion : 7%",
+    "riGTxt": "CORUM Eurolife : 0,25% BCO : 0,75% CORUM BEHY : 0,6% CORUM Butler Entreprises : 0,5% CORUM Tellia : 0,6% CORUM Visio : 0,5% CORUM Rosetta : 0,6% Sienna Obligations Vertes ISR : 0,2% Sienna Solidaire ISR : 0,2% CORUM Origin : 0% CORUM XL: 0% CORUM Eurion : 0%",
+    "deMax": null,
+    "incCie": null,
+    "incEq": null,
+    "incAmb": null,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.01,
+     "Partie du contrat investie en UC": 0.04,
+     "Partie du contrat investie en UC faiblement margée (SCPI)": 0.0
+    },
+    "pvSup": {
+     "SCPI ORIGIN - EURION - XL": 0.45,
+     "BUTLER ENTREPRISE": 0.19,
+     "ROSETTA": 0.2,
+     "BCO - BEHY": 0.15,
+     "CORUM EUROLIFE - TELLIA - VISIO - SIENNA OBLIG VERTES ISR - SIENNA SOLIDAIRE ISR": 0.0
+    }
+   },
+   {
+    "nom": "Le PER Eres by Spirica",
+    "type": "per",
+    "fraisTxt": "Jusqu'à 4,80%",
+    "fgTxt": "Fonds € : 2,3% UC : 1% en gestion libre 0,85% si gestion pilotée +Frais de gestion des UC souscrites (tableau fourni par la compagnie Eres)",
+    "riTxt": "Jusqu'à 4,80%",
+    "riGTxt": "Fonds € : 0,2% UC SEI : 1,5% UC : 1% UC EN GESTION PILOTEE : 1,4% SCPI : encours : 0,2% dividende : 8%",
+    "deMax": 4.8,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.0,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.0,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.05,
+     "Partie du contrat investie en UC SEI": 0.05
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "Le PER Eres by Swisslife",
+    "type": "per",
+    "fraisTxt": "Jusqu'à 4,80%",
+    "fgTxt": "Fonds € : 1% UC : 1% en gestion libre 0,9% si gestion pilotée +Frais de gestion des UC souscrites (tableau fourni par la compagnie Eres)",
+    "riTxt": "Jusqu'à 4,80%",
+    "riGTxt": "Fonds € : 0,2% UC SEI : 1,5% UC : 1% UC EN GESTION PILOTEE : 1,25% SCPI : encours : 0,2% dividende : 8%",
+    "deMax": 4.8,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.0,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.0,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.05,
+     "Partie du contrat investie en UC SEI": 0.05
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "Capi Stratégic Premium",
+    "type": "capi",
+    "fraisTxt": "Jusqu'à 4,75%",
+    "fgTxt": "Fonds € : 0,65% UC : 0,96% + Frais de gestion des UC souscrites (selon tableau des UC fourni par la compagnie Swiss Life)",
+    "riTxt": "Jusqu'à 4,75%",
+    "riGTxt": "Fonds € : 0,05% UC : 0,51% +100% des rétrocesssions financières sur les UC souscrites (selon tableau des UC fourni par la compagnie Swiss Life)",
+    "deMax": 4.75,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.01,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.03,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.08,
+     "Partie du contrat investie en UC SEI": 0.12
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "PGA Capi",
+    "type": "capi",
+    "fraisTxt": "Jusqu'à 4,50%",
+    "fgTxt": "Fonds € : 0,80% UC : 1,00% +Frais de gestion des UC souscrites (tableau fourni par la compagnie Selencia)",
+    "riTxt": "Jusqu'à 4,50%",
+    "riGTxt": "Fonds € : 0,30% UC : 0,45% + 100% des rétrocesssions financières sur les UC souscrites (selon tableau des UC fourni par la compagnie Selencia)",
+    "deMax": 4.5,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.01,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.03,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.08,
+     "Partie du contrat investie en UC SEI": 0.12
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "Corum Capi",
+    "type": "capi",
+    "fraisTxt": "CORUM Eurolife : 0% BCO : 5% CORUM BEHY : 5% CORUM Butler Entreprises : 5% CORUM Tellia : 0% CORUM Visio : 0% CORUM Rosetta : 6,2% Sienna Obligations Vertes ISR : 0% Sienna Solidaire ISR : 0% CORUM Origin : 12% CORUM XL: 12% CORUM Eurion :12%",
+    "fgTxt": "Fonds € : 0,60% UC : 0% +Frais de gestion des UC souscrites (tableau fourni par la compagnie Corum)",
+    "riTxt": "CORUM Eurolife : 0% BCO : 2,38% CORUM BEHY : 2,38% CORUM Butler Entreprises : 3% CORUM Tellia : 0% CORUM Visio : 0% CORUM Rosetta : 2,88% Sienna Obligations Vertes ISR : 0% Sienna Solidaire ISR : 0% CORUM Origin : 7% CORUM XL: 7% CORUM Eurion : 7%",
+    "riGTxt": "CORUM Eurolife : 0,25% BCO : 0,75% CORUM BEHY : 0,6% CORUM Butler Entreprises : 0,5% CORUM Tellia : 0,6% CORUM Visio : 0,5% CORUM Rosetta : 0,6% Sienna Obligations Vertes ISR : 0,2% Sienna Solidaire ISR : 0,2% CORUM Origin : 0% CORUM XL: 0% CORUM Eurion : 0%",
+    "deMax": null,
+    "incCie": null,
+    "incEq": null,
+    "incAmb": null,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.01,
+     "Partie du contrat investie en UC": 0.04,
+     "Partie du contrat investie en UC faiblement margée (SCPI)": 0.0
+    },
+    "pvSup": {
+     "SCPI ORIGIN - EURION - XL": 0.45,
+     "BUTLER ENTREPRISE": 0.19,
+     "ROSETTA": 0.2,
+     "BCO - BEHY": 0.15,
+     "CORUM EUROLIFE - TELLIA - VISIO - SIENNA OBLIG VERTES ISR - SIENNA SOLIDAIRE ISR": 0.0
+    }
+   },
+   {
+    "nom": "Eres Sélection",
+    "type": "es",
+    "fraisTxt": "Jusqu'à 5%",
+    "fgTxt": "Fonds € : 2,3% UC : 1% en gestion libre 0,85% si gestion pilotée +Frais de gestion des UC souscrites (tableau fourni par la compagnie Eres)",
+    "riTxt": "Jusqu'à 5%",
+    "riGTxt": "Fonds € : 0,2% UC SEI : 1,5% UC : 1% UC EN GESTION PILOTEE : 1,4% SCPI : encours : 0,2% dividende : 8%",
+    "deMax": 5.0,
+    "incCie": 0.5,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.0,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.0,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.05,
+     "Partie du contrat investie en UC SEI": 0.05
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "Abeille Épargne Active",
+    "type": "av",
+    "ferme": true,
+    "deMax": 4.9,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.02,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.1,
+     "Partie du contrat investie en UC SEI": 0.1
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "Abeille Capitalisation Active",
+    "type": "capi",
+    "ferme": true,
+    "deMax": 4.9,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.02,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.1,
+     "Partie du contrat investie en UC SEI": 0.1
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "Abeille Retraite Plurielle",
+    "type": "per",
+    "ferme": true,
+    "deMax": 4.9,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.01,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.05,
+     "Partie du contrat investie en UC SEI": 0.05
+    },
+    "pvSup": {}
+   },
+   {
+    "nom": "PER EXPERT",
+    "type": "per",
+    "ferme": true,
+    "deMax": 4.95,
+    "incCie": 0,
+    "incEq": 0.24,
+    "incAmb": 0.4,
+    "pvEnc": {
+     "Partie du contrat investie en fond euros": 0.0,
+     "Partie du contrat investie en UC faiblement margée (ETF, monétaire…)": 0.0,
+     "Partie du contrat investie en UC (hors UC SEI)": 0.05,
+     "Partie du contrat investie en UC SEI": 0.05
+    },
+    "pvSup": {}
+   }
+  ],
+  "cif": [
+   {
+    "nom": "Food Invest 3",
+    "nomInovea": "Food Invest 3 (FPCI)",
+    "cat": "FCPR",
+    "fe": 5.0,
+    "fg": 2.65,
+    "fgTxt": "Part A : 2,65% Part B : 2,00%",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 0.78,
+    "riGTxt": "Part A : 0,78% Part B : 0,44%",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "Part A : PV 0,08 Part B : PV 0,04",
+    "ouvert": true
+   },
+   {
+    "nom": "Co Invest",
+    "nomInovea": "Co Invest (FPCI)",
+    "cat": "FCPR",
+    "fe": 5.0,
+    "fg": 1.85,
+    "fgTxt": "Parts A / A2 : 1,85% Parts B / B1 / B2 : 1,40%",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 0.6,
+    "riGTxt": "",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,06",
+    "ouvert": true
+   },
+   {
+    "nom": "Elevation Immo Opportunités",
+    "nomInovea": "Elevation Immo Opportunités (FPCI)",
+    "cat": "FCPR",
+    "fe": 5.0,
+    "fg": 2.2,
+    "fgTxt": "Parts A / A2 : 2,20% Parts B / B2 : 1,75%",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 0.85,
+    "riGTxt": "",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,09",
+    "ouvert": true
+   },
+   {
+    "nom": "Outre Mer 6",
+    "nomInovea": "Outre Mer 6 (FIP)",
+    "cat": "FIP_FCPI",
+    "fe": 5.0,
+    "fg": 2.52,
+    "fgTxt": "",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 1.0,
+    "riGTxt": "",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,1",
+    "ouvert": true
+   },
+   {
+    "nom": "Elevation Patria",
+    "nomInovea": "Elevation Patria (FPCI)",
+    "cat": "FCPR",
+    "fe": 5.0,
+    "fg": 2.5,
+    "fgTxt": "Parts A / A2 : 2,50% Parts B / B2 : 2,00%",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 0.85,
+    "riGTxt": "",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,09",
+    "ouvert": true
+   },
+   {
+    "nom": "Elevation Secondary 2",
+    "nomInovea": "Elevation Secondary 2 (FPCI)",
+    "cat": "FCPR",
+    "fe": 5.0,
+    "fg": 2.2,
+    "fgTxt": "Parts A / A2 : 2,20% Parts B / B1 / B2 : 1,75%",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 0.85,
+    "riGTxt": "",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,09",
+    "ouvert": true
+   },
+   {
+    "nom": "Elevation Miriad 3",
+    "nomInovea": "Elevation Miriad 3 (FPCI)",
+    "cat": "FCPR",
+    "fe": 5.0,
+    "fg": 2.2,
+    "fgTxt": "Parts A / A2 : 2,20% Parts B / B1 / B2 : 1,75%",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 0.85,
+    "riGTxt": "",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,09",
+    "ouvert": true
+   },
+   {
+    "nom": "G3F",
+    "nomInovea": "G3F (Girardin)",
+    "cat": "GIR_PD",
+    "fe": 0,
+    "fg": null,
+    "fgTxt": "Néant",
+    "ri": 3.0,
+    "riTxt": "",
+    "riG": null,
+    "riGTxt": "Néant",
+    "pv": 0.25,
+    "pvTxt": "PV = 0,25",
+    "pvEncTxt": "Néant",
+    "ouvert": true
+   },
+   {
+    "nom": "ALTO INNOVATION",
+    "nomInovea": "ALTO INNOVATION (FCPI)",
+    "cat": "FIP_FCPI",
+    "fe": 5.0,
+    "fg": 3.33,
+    "fgTxt": "",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 1.1,
+    "riGTxt": "",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,11",
+    "ouvert": true
+   },
+   {
+    "nom": "Suites Parisiennes 2026 Parts sociales",
+    "nomInovea": "Suites Parisiennes 2026 Parts sociales",
+    "cat": "PS_3COL",
+    "fe": 0,
+    "fg": null,
+    "fgTxt": "Néant",
+    "ri": 4.0,
+    "riTxt": "4% + 1,5%",
+    "riG": null,
+    "riGTxt": "Néant",
+    "pv": 0.35,
+    "pvTxt": "PV = 0,35",
+    "pvEncTxt": "Néant",
+    "ouvert": true
+   },
+   {
+    "nom": "Saint Germain Parts sociales",
+    "nomInovea": "Saint Germain Parts sociales",
+    "cat": "PS_3COL",
+    "fe": 0,
+    "fg": null,
+    "fgTxt": "Néant",
+    "ri": 5.0,
+    "riTxt": "5% + 1,5%",
+    "riG": null,
+    "riGTxt": "Néant",
+    "pv": 0.42,
+    "pvTxt": "PV = 0,42",
+    "pvEncTxt": "Néant",
+    "ouvert": true
+   },
+   {
+    "nom": "Altaroc Odyssey Millésime 2024",
+    "nomInovea": "Altaroc Odyssey Millésime 2024 (FPCI)",
+    "cat": "FCPR",
+    "fe": 5.0,
+    "fg": 2.5,
+    "fgTxt": "Montant souscrit entre 100,000 et 499,999 EUR : 2,5% Montant souscrit entre 500,000 et 999,999 EUR : 2,25% Montant souscrit entre 1,000,000 et 1,999,999 EUR : 2,0% Montant souscrit entre 2,000,000 et 2,999,999 EUR : 1,8% Montant souscrit entre 3,000,000 et 9,999,999 EUR : 1,65% Montant souscrit supérieur à 10,000,000 EUR : 1,5%",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 0.9,
+    "riGTxt": "Montant souscrit entre 100,000 et 499,999 EUR : 0,9% Montant souscrit entre 500,000 et 999,999 EUR : 0,8% Montant souscrit entre 1,000,000 et 1,999,999 EUR : 0,65% Montant souscrit entre 2,000,000 et 2,999,999 EUR : 0,55% Montant souscrit entre 3,000,000 et 9,999,999 EUR : 0,5% Montant souscrit supérieur à 10,000,000 EUR : 0,45%",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,09 PV 0,08 PV 0,07 PV 0,06 PV 0,05 PV 0,05",
+    "ouvert": true
+   },
+   {
+    "nom": "Altaroc Odyssey Millésime 2025",
+    "nomInovea": "Altaroc Odyssey Millésime 2025 (FPCI)",
+    "cat": "FCPR",
+    "fe": 5.0,
+    "fg": 2.5,
+    "fgTxt": "Montant souscrit entre 100,000 et 499,999 EUR : 2,5% Montant souscrit entre 500,000 et 999,999 EUR : 2,25% Montant souscrit entre 1,000,000 et 1,999,999 EUR : 2,0% Montant souscrit entre 2,000,000 et 2,999,999 EUR : 1,8% Montant souscrit entre 3,000,000 et 9,999,999 EUR : 1,65% Montant souscrit supérieur à 10,000,000 EUR : 1,5%",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 0.9,
+    "riGTxt": "Montant souscrit entre 100,000 et 499,999 EUR : 0,9% Montant souscrit entre 500,000 et 999,999 EUR : 0,8% Montant souscrit entre 1,000,000 et 1,999,999 EUR : 0,65% Montant souscrit entre 2,000,000 et 2,999,999 EUR : 0,55% Montant souscrit entre 3,000,000 et 9,999,999 EUR : 0,5% Montant souscrit supérieur à 10,000,000 EUR : 0,45%",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,09 PV 0,08 PV 0,07 PV 0,06 PV 0,05 PV 0,05",
+    "ouvert": true
+   },
+   {
+    "nom": "Cœur Forest",
+    "nomInovea": "Cœur Forest (GFI)",
+    "cat": "GFI",
+    "fe": 12.0,
+    "fg": 0.888,
+    "fgTxt": "",
+    "ri": 7.0,
+    "riTxt": "",
+    "riG": null,
+    "riGTxt": "Néant",
+    "pv": 0.45,
+    "pvTxt": "PV = 0,45",
+    "pvEncTxt": "Néant",
+    "ouvert": true
+   },
+   {
+    "nom": "Forecial",
+    "nomInovea": "Forecial (GFI)",
+    "cat": "GFI",
+    "fe": 12.0,
+    "fg": 0.9,
+    "fgTxt": "",
+    "ri": 7.0,
+    "riTxt": "",
+    "riG": null,
+    "riGTxt": "Néant",
+    "pv": 0.45,
+    "pvTxt": "PV = 0,45",
+    "pvEncTxt": "Néant",
+    "ouvert": true
+   },
+   {
+    "nom": "Financement participatif",
+    "nomInovea": "Financement participatif",
+    "cat": "OBLIG",
+    "fe": 0,
+    "fg": null,
+    "fgTxt": "Néant",
+    "ri": 1.0,
+    "riTxt": "Offre Grand Public : 1% Offre France : 1,25% Offre étranger : 1,5%",
+    "riG": null,
+    "riGTxt": "Néant",
+    "pv": 0.06,
+    "pvTxt": "Offre Grand Public : PV 0,06 Offre France : PV 0,08 Offre étranger : PV 0,1",
+    "pvEncTxt": "Néant",
+    "ouvert": true
+   },
+   {
+    "nom": "Parts sociales",
+    "nomInovea": "Parts sociales",
+    "cat": "PS_3COL",
+    "fe": 0,
+    "fg": null,
+    "fgTxt": "Néant",
+    "ri": 5.0,
+    "riTxt": "5%+1,5%",
+    "riG": null,
+    "riGTxt": "Néant",
+    "pv": 0.42,
+    "pvTxt": "PV = 0,42",
+    "pvEncTxt": "Néant",
+    "ouvert": true
+   },
+   {
+    "nom": "Titres participatifs",
+    "nomInovea": "Titres participatifs",
+    "cat": "TP_3COL",
+    "fe": 0,
+    "fg": null,
+    "fgTxt": "Néant",
+    "ri": 5.0,
+    "riTxt": "5%+1,5%",
+    "riG": null,
+    "riGTxt": "Néant",
+    "pv": 0.42,
+    "pvTxt": "PV = 0,42",
+    "pvEncTxt": "Néant",
+    "ouvert": true
+   },
+   {
+    "nom": "Hôtels Sélection Europe N°4",
+    "nomInovea": "Hôtels Sélection Europe N°4 (FCPR)",
+    "cat": "FCPR",
+    "fe": 5.0,
+    "fg": 2.75,
+    "fgTxt": "",
+    "ri": 5.0,
+    "riTxt": "Jusqu'à 5%",
+    "riG": 0.8,
+    "riGTxt": "",
+    "pv": 0.321,
+    "pvTxt": "PV = taux de frais de souscription / 15,6",
+    "pvEncTxt": "PV 0,08",
+    "ouvert": true
+   },
+   {
+    "nom": "Kyaneos Denormandie 2024",
+    "nomInovea": "Kyaneos Denormandie 2024 (SCPI)",
+    "cat": "SCPI_FISC",
+    "ouvert": false,
+    "pv": 0.58,
+    "ri": 9.0,
+    "fe": 12.0
+   },
+   {
+    "nom": "Performance Pierre",
+    "nomInovea": "Performance Pierre (FIA)",
+    "cat": "FIA",
+    "ouvert": false,
+    "fe": 5.0,
+    "ri": null,
+    "pvEncTxt": "PV 0,10"
+   },
+   {
+    "nom": "Parts Sociales",
+    "nomInovea": "Parts Sociales",
+    "cat": "PS_3COL",
+    "ouvert": false,
+    "pv": 0.42,
+    "ri": 6.5,
+    "fe": null
+   },
+   {
+    "nom": "Cave Invest",
+    "nomInovea": "Cave Invest (mandat)",
+    "cat": "SERV_FIN",
+    "ouvert": false,
+    "pv": 0.3,
+    "ri": 4.0,
+    "fe": null
+   },
+   {
+    "nom": "U'Wine Grands Crus",
+    "nomInovea": "U'Wine Grands Crus (Private Equity)",
+    "cat": "SERV_FIN",
+    "ouvert": false,
+    "pv": 0.3,
+    "ri": 4.0,
+    "fe": null
+   },
+   {
+    "nom": "FCPI Alto Innovation",
+    "nomInovea": "FCPI Alto Innovation (FCPI)",
+    "cat": "FIP_FCPI",
+    "ouvert": false,
+    "fe": 5.0,
+    "ri": null,
+    "pvEncTxt": "PV 0,10"
+   },
+   {
+    "nom": "FIP Outre Mer",
+    "nomInovea": "FIP Outre Mer (FIP)",
+    "cat": "FIP_FCPI",
+    "ouvert": false,
+    "fe": 5.0,
+    "ri": null,
+    "pvEncTxt": "PV 0,10"
+   },
+   {
+    "nom": "Elevation Immo 2",
+    "nomInovea": "Elevation Immo 2 (FCPR)",
+    "cat": "FCPR",
+    "ouvert": false,
+    "fe": 5.0,
+    "ri": null,
+    "pvEncTxt": "PV 0,06"
+   },
+   {
+    "nom": "Milésime Altaroc Global",
+    "nomInovea": "Milésime Altaroc Global (FPCI)",
+    "cat": "FCPR",
+    "ouvert": false,
+    "fe": 4.0,
+    "ri": 0.9,
+    "pvEncTxt": "PV 0,05"
+   },
+   {
+    "nom": "Select Promotion",
+    "nomInovea": "Select Promotion (FCPR)",
+    "cat": "FCPR",
+    "ouvert": false,
+    "fe": 5.0,
+    "ri": null,
+    "pvEncTxt": "PV 0,10"
+   },
+   {
+    "nom": "Immo Remploi",
+    "nomInovea": "Immo Remploi (FPCI)",
+    "cat": "FCPR",
+    "ouvert": false,
+    "fe": 5.0,
+    "ri": null,
+    "pvEncTxt": "PV 0,10"
+   }
+  ],
+  "immo": [
+   {
+    "nom": "Programmes certifiés INOVÉA",
+    "base": "Point valeur (PV) appliqué sur le montant de l'investissement",
+    "pvTxt": "PV 0,60 à 0,75",
+    "pvMin": 0.6,
+    "pvMax": 0.75
+   },
+   {
+    "nom": "Malraux, Déficit Foncier",
+    "base": "Point valeur (PV) appliqué sur le prix du foncier + travaux",
+    "pvTxt": "PV 0,73",
+    "pvMin": 0.73,
+    "pvMax": 0.73
+   },
+   {
+    "nom": "Monuments historiques, gamme prestige, Denormandie, autres",
+    "base": "Point valeur (PV) appliqué sur le prix du foncier + travaux",
+    "pvTxt": "PV 0,54",
+    "pvMin": 0.54,
+    "pvMax": 0.54
+   },
+   {
+    "nom": "Démembrement temporaire",
+    "base": "Point valeur (PV) appliqué sur le montant de la souscription réalisée",
+    "pvTxt": "PV 0,40 à 0,50",
+    "pvMin": 0.4,
+    "pvMax": 0.5
+   },
+   {
+    "nom": "SCI Créquy (Déficit Foncier)",
+    "base": "Point valeur (PV) appliqué sur le montant de la souscription réalisée",
+    "pvTxt": "PV 0,51",
+    "pvMin": 0.51,
+    "pvMax": 0.51
+   },
+   {
+    "nom": "Ancien sous régime LMNP (Coliving)",
+    "base": "Point valeur (PV) appliqué sur le prix d'acquisition FAI + travaux",
+    "pvTxt": "PV jusqu'à 1",
+    "pvMin": 1.0,
+    "pvMax": 1.0
+   },
+   {
+    "nom": "Immobilier ancien",
+    "base": "Point valeur (PV) appliqué sur le prix d'acquisition FAI",
+    "pvTxt": "PV 0,42 à 1",
+    "pvMin": 0.42,
+    "pvMax": 1.0
+   }
+  ],
+  "notes": {
+   "immoCredit": "Si financement de votre opération via une solution INOVEA Crédit : application d'un PV 0,02 pris en compte uniquement sur votre volume d'affaires (VA)",
+   "prevoyance": "Assurance emprunteur, prévoyance TNS, temporaire décès, homme clé, croisée associés : frais de dossier 0 à 1 000 €, commissionnement 0 à 45 %, PV 0 à 2,88 sur la cotisation HT (VA comptabilisé à partir de 5 % de commissionnement).",
+   "scpiFormule": "Rémunération conseiller SCPI = taux de la qualification du conseiller × PV de la SCPI."
+  },
+  "scpiFermees": [
+   {
+    "inovea": "Kyaneos Denormandie 2024",
+    "fraisSous": 12.0,
+    "remInovea": 9.0,
+    "pv": 0.58,
+    "ouverte": false
+   },
+   {
+    "inovea": "Cœur d'avenir",
+    "fraisSous": 12.0,
+    "fraisGestion": 12.0,
+    "fraisGestionNote": "",
+    "remInovea": 8.5,
+    "remInoveaNote": "+0,50% jusqu'au 31/12/2027",
+    "remInoveaEncours": null,
+    "pv": 0.58,
+    "ouverte": false
+   }
+  ]
+ },
+ "financement": {
+  "maj": "01/12/2026",
+  "source": "Fiches partenaires INOVEA : CACF 09/2026, CFCAL et CFCAL Signature 11/2026, LCL 10/2026 ; liste des SCPI finançables : retrait de Cœur d'Avenir",
+  "note": "Source : fiches partenaires INOVEA. Sur la fiche CFCAL, les tranches de durée des locataires sont mal libellées (≤ 15 ans, > 15 ≤ 25 ans, > 15 ≤ 20 ans, > 20 ≤ 25 ans) ; elles sont lues ici comme ≤ 10, 10-15, 15-20 et 20-25 ans, à confirmer auprès du partenaire.",
+  "partenaires": [
+   {
+    "id": "cacf",
+    "nom": "Crédit Agricole (CACF)",
+    "type": "SCPI (voir liste) · crédit conso affecté",
+    "maj": "09/2026",
+    "simulable": true,
+    "calcul": {
+     "taux": 5.7,
+     "grille": null,
+     "dureeMin": 60,
+     "dureeMax": 246,
+     "differe": "total",
+     "differeMax": 6,
+     "montantMin": 10000,
+     "montantMax": null,
+     "assurance": "facultative",
+     "endettement": 40,
+     "apport": {
+      "mode": "pct",
+      "pct": 10
+     },
+     "fraisDossier": {
+      "pct": 0,
+      "plafond": null
+     },
+     "nantissementParScpi": 0,
+     "courtage": null,
+     "rappels": [
+      {
+       "texte": "Montant maximum : 25 × revenus mensuels"
+      }
+     ]
+    },
+    "fiche": {
+     "infos": [
+      [
+       "Profils éligibles",
+       "Personnes physiques · résidents français, DROM-COM inclus · expatriés salariés d’une grande entreprise dont le siège est en France"
+      ],
+      [
+       "Profils exclus",
+       "TNS en micro · logés à titre gratuit selon conditions"
+      ],
+      [
+       "Âge maximum",
+       "81 ans"
+      ],
+      [
+       "Durée",
+       "De 5 à 20 ans + différé total de 6 mois"
+      ],
+      [
+       "Montant",
+       "De 10 000 € à 25 × les revenus mensuels"
+      ],
+      [
+       "Frais",
+       "0 €"
+      ],
+      [
+       "Assurance",
+       "Recommandée, facultative"
+      ],
+      [
+       "Garantie",
+       "Nantissement des parts"
+      ]
+     ],
+     "taux": {
+      "titre": "Taux unique",
+      "lignes": [
+       [
+        "Taux unique",
+        "5,70 %"
+       ]
+      ]
+     },
+     "retenir": [
+      [
+       "Apport",
+       "10 % de la souscription"
+      ],
+      [
+       "Endettement",
+       "40 % en endettement classique"
+      ],
+      [
+       "Recevabilité",
+       "TNS : 3 bilans minimum · loyer fictif de 20 % des revenus · titre de séjour de 10 ans"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "cfcal",
+    "nom": "CFCAL",
+    "type": "SCPI (voir liste) · crédit conso affecté",
+    "maj": "11/2026",
+    "simulable": true,
+    "calcul": {
+     "taux": null,
+     "grille": {
+      "proprietaire": [
+       [
+        120,
+        5.25
+       ],
+       [
+        180,
+        5.55
+       ],
+       [
+        240,
+        5.7
+       ],
+       [
+        300,
+        5.8
+       ]
+      ],
+      "locataire": [
+       [
+        120,
+        5.65
+       ],
+       [
+        180,
+        5.75
+       ],
+       [
+        240,
+        5.9
+       ],
+       [
+        300,
+        6.0
+       ]
+      ]
+     },
+     "dureeMin": 120,
+     "dureeMax": 300,
+     "differe": "partiel",
+     "differeMax": 9,
+     "montantMin": 40000,
+     "montantMax": {
+      "proprietaire": 600000,
+      "locataire": 300000
+     },
+     "assurance": "obligatoire",
+     "endettement": 40,
+     "apport": {
+      "mode": "courtage"
+     },
+     "fraisDossier": {
+      "pct": 0,
+      "plafond": null
+     },
+     "nantissementParScpi": 136.84,
+     "courtage": {
+      "pct": 1,
+      "min": 1000
+     },
+     "rappels": [
+      {
+       "texte": "20 % du montant emprunté à détenir en épargne"
+      }
+     ]
+    },
+    "fiche": {
+     "infos": [
+      [
+       "Profils éligibles",
+       "Personnes physiques · résidents français ; DROM et Corse si pleinement propriétaires"
+      ],
+      [
+       "Profils exclus",
+       "TNS en micro et au bilan · bénéficiaires effectifs > 25 % · logés à titre gratuit selon conditions"
+      ],
+      [
+       "Âge maximum",
+       "85 ans"
+      ],
+      [
+       "Durée",
+       "De 10 à 25 ans, dont différé partiel de 9 mois"
+      ],
+      [
+       "Montant",
+       "De 40 000 € à 300 000 € (locataires) · jusqu’à 600 000 € (propriétaires)"
+      ],
+      [
+       "Honoraires de courtage",
+       "1 % du montant financé, minimum 1 000 €"
+      ],
+      [
+       "Assurance",
+       "Obligatoire"
+      ],
+      [
+       "Garantie",
+       "Nantissement des parts"
+      ]
+     ],
+     "taux": {
+      "titre": "Taux selon la durée",
+      "cols": [
+       "Durée",
+       "Propriétaires",
+       "Locataires"
+      ],
+      "lignes": [
+       [
+        "≤ 10 ans",
+        "5,25 %",
+        "5,65 %"
+       ],
+       [
+        "> 10 ans ≤ 15 ans",
+        "5,55 %",
+        "5,75 %"
+       ],
+       [
+        "> 15 ans ≤ 20 ans",
+        "5,70 %",
+        "5,90 %"
+       ],
+       [
+        "> 20 ans ≤ 25 ans",
+        "5,80 %",
+        "6,00 %"
+       ]
+      ]
+     },
+     "retenir": [
+      [
+       "Apport",
+       "Honoraires de courtage"
+      ],
+      [
+       "Critères",
+       "40 % d’endettement maximum · 20 % du montant emprunté en épargne"
+      ],
+      [
+       "Frais CFCAL finançables",
+       "Nantissement 136,84 € par SCPI · frais de dossier offerts"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "sig",
+    "nom": "CFCAL Signature",
+    "type": "SCPI (voir liste) · crédit conso affecté",
+    "maj": "11/2026",
+    "simulable": true,
+    "calcul": {
+     "taux": null,
+     "grille": {
+      "proprietaire": [
+       [
+        120,
+        5.2
+       ],
+       [
+        180,
+        5.45
+       ],
+       [
+        240,
+        5.6
+       ],
+       [
+        300,
+        5.7
+       ]
+      ],
+      "locataire": [
+       [
+        120,
+        5.4
+       ],
+       [
+        180,
+        5.65
+       ],
+       [
+        240,
+        5.7
+       ],
+       [
+        300,
+        5.8
+       ]
+      ]
+     },
+     "dureeMin": 120,
+     "dureeMax": 300,
+     "differe": "partiel",
+     "differeMax": 9,
+     "montantMin": 40000,
+     "montantMax": {
+      "proprietaire": 600000,
+      "locataire": 300000
+     },
+     "assurance": "obligatoire",
+     "endettement": 40,
+     "apport": {
+      "mode": "courtage"
+     },
+     "fraisDossier": {
+      "pct": 0,
+      "plafond": null
+     },
+     "nantissementParScpi": 0,
+     "courtage": {
+      "pct": 1,
+      "min": 1000
+     },
+     "rappels": [
+      {
+       "texte": "Patrimoine net ≥ montant du prêt · frais de cautionnement à ajouter",
+       "alerte": true
+      }
+     ]
+    },
+    "fiche": {
+     "infos": [
+      [
+       "Profils éligibles",
+       "Personnes physiques · résidents français ; DROM et Corse si pleinement propriétaires"
+      ],
+      [
+       "Profils exclus",
+       "TNS en micro et au bilan · bénéficiaires effectifs > 25 % · logés à titre gratuit selon conditions"
+      ],
+      [
+       "Âge maximum",
+       "85 ans"
+      ],
+      [
+       "Durée",
+       "De 10 à 25 ans, dont différé partiel de 9 mois maximum"
+      ],
+      [
+       "Montant",
+       "De 40 000 € à 300 000 € (locataires) · jusqu’à 600 000 € (propriétaires)"
+      ],
+      [
+       "Honoraires de courtage",
+       "1 % du montant financé, minimum 1 000 €"
+      ],
+      [
+       "Assurance",
+       "Obligatoire"
+      ],
+      [
+       "Condition",
+       "Patrimoine net (immobilier + épargne) ≥ montant du prêt"
+      ]
+     ],
+     "taux": {
+      "titre": "Taux selon la durée",
+      "cols": [
+       "Durée",
+       "Propriétaires",
+       "Locataires"
+      ],
+      "lignes": [
+       [
+        "≤ 10 ans",
+        "5,20 %",
+        "5,40 %"
+       ],
+       [
+        "> 10 ans ≤ 15 ans",
+        "5,45 %",
+        "5,65 %"
+       ],
+       [
+        "> 15 ans ≤ 20 ans",
+        "5,60 %",
+        "5,70 %"
+       ],
+       [
+        "> 20 ans ≤ 25 ans",
+        "5,70 %",
+        "5,80 %"
+       ]
+      ]
+     },
+     "retenir": [
+      [
+       "Apport",
+       "Honoraires de courtage"
+      ],
+      [
+       "Endettement",
+       "40 % maximum en endettement classique"
+      ],
+      [
+       "Frais CFCAL finançables",
+       "Frais de cautionnement · frais de dossier offerts"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "lcl",
+    "nom": "LCL",
+    "type": "Immobilier · crédit immobilier",
+    "maj": "10/2026",
+    "simulable": false,
+    "calcul": null,
+    "fiche": {
+     "infos": [
+      [
+       "Profils éligibles",
+       "Personnes physiques + SCI pour le LLI · résidents français hors DROM-COM"
+      ],
+      [
+       "Profils exclus",
+       "Non-résidents"
+      ],
+      [
+       "Âge maximum",
+       "75 ans"
+      ],
+      [
+       "Durée",
+       "De 7 à 27 ans, dont différé partiel ou total de 24 mois"
+      ],
+      [
+       "Frais",
+       "1 000 € de frais de dossier · 1 500 € de courtage maximum · garantie Crédit Logement"
+      ],
+      [
+       "Assurance",
+       "Obligatoire"
+      ],
+      [
+       "Contreparties",
+       "Domiciliation bancaire (d’un des 2 clients si 2 emprunteurs) · assurance habitation"
+      ]
+     ],
+     "taux": {
+      "titre": "Taux",
+      "lignes": [
+       [
+        "Taux fixes",
+        "Négociables selon le profil client, nous consulter"
+       ]
+      ]
+     },
+     "retenir": [
+      [
+       "Endettement",
+       "35 %, avec les futurs revenus locatifs retenus à 70 %"
+      ],
+      [
+       "Projets finançables",
+       "Denormandie (financement des travaux), LMNP (hors taxe, financement du mobilier), LLI, Malraux et MH, résidence principale"
+      ],
+      [
+       "Apport client",
+       "À partir de 1 000 €"
+      ]
+     ],
+     "note": "Taux à demander au partenaire. Pour un projet Denormandie : différé jusqu’à 24 mois."
+    }
+   }
+  ],
+  "scpiFinancables": {
+   "maj": "26/03/2026",
+   "source": "Liste INOVÉA des SCPI finançables à crédit (CACF / CFCAL) ; Cœur d'Avenir retirée le 01/12/2026 (absorbée par Cœur de Régions)",
+   "liste": [
+    {
+     "nom": "Cristal Life",
+     "pv": 0.58,
+     "cacf": true,
+     "cfcal": false,
+     "ticket": 208
+    },
+    {
+     "nom": "Cristal Rente",
+     "pv": 0.58,
+     "cacf": true,
+     "cfcal": false,
+     "ticket": 255.68
+    },
+    {
+     "nom": "Cœur d'Europe",
+     "pv": 0.58,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 2020
+    },
+    {
+     "nom": "Cœur Régions",
+     "pv": 0.58,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 2656
+    },
+    {
+     "nom": "Denormandie",
+     "pv": 0.58,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 10000
+    },
+    {
+     "nom": "Périal Opportunités Europe",
+     "pv": 0.58,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 220
+    },
+    {
+     "nom": "PF Hospitalité Europe",
+     "pv": 0.55,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 4400
+    },
+    {
+     "nom": "Ncap Continent",
+     "pv": 0.54,
+     "cacf": true,
+     "cfcal": false,
+     "ticket": 2100
+    },
+    {
+     "nom": "Ncap Régions",
+     "pv": 0.54,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 3410
+    },
+    {
+     "nom": "Corum XL",
+     "pv": 0.52,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 195
+    },
+    {
+     "nom": "Comète",
+     "pv": 0.51,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 5000
+    },
+    {
+     "nom": "MomenTime",
+     "pv": 0.51,
+     "cacf": false,
+     "cfcal": false,
+     "ticket": 1000
+    },
+    {
+     "nom": "Transitions Europe",
+     "pv": 0.51,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 1010
+    },
+    {
+     "nom": "Kyaneos Pierre",
+     "pv": 0.51,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 2220
+    },
+    {
+     "nom": "Activimmo",
+     "pv": 0.51,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 6100
+    },
+    {
+     "nom": "PF Grand Paris",
+     "pv": 0.51,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 4580
+    },
+    {
+     "nom": "Eurion",
+     "pv": 0.49,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 215
+    },
+    {
+     "nom": "Ncap Education Santé",
+     "pv": 0.48,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 1010
+    },
+    {
+     "nom": "Immorente",
+     "pv": 0.48,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 340
+    },
+    {
+     "nom": "Corum USA",
+     "pv": 0.45,
+     "cacf": false,
+     "cfcal": false,
+     "ticket": 200
+    },
+    {
+     "nom": "Origin",
+     "pv": 0.45,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 1135
+    },
+    {
+     "nom": "Périal O2",
+     "alias": [
+      "PFO2"
+     ],
+     "pv": 0.45,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 4920
+    },
+    {
+     "nom": "Pierre Capitale",
+     "pv": 0.45,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 188
+    },
+    {
+     "nom": "Sélecti Pierre 2",
+     "pv": 0.45,
+     "cacf": false,
+     "cfcal": true,
+     "ticket": 7730
+    },
+    {
+     "nom": "Europe Invest",
+     "pv": 0.42,
+     "cacf": true,
+     "cfcal": true,
+     "ticket": 235
+    }
+   ]
+  }
+ }
+}
